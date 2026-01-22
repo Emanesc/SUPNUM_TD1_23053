@@ -11,7 +11,6 @@ com\example\demo\soap\GetAllServersRequest.class
 com\example\demo\service\ServerService.class
 com\example\demo\exception\GlobalExceptionHandler.class
 com\example\demo\model\Server.class
-com\example\demo\config\OpenApiConfig.class
 com\example\demo\soap\GetAllServersResponse.class
 com\example\demo\soap\StopServerResponse.class
 com\example\demo\soap\GetServerStatusResponse.class
